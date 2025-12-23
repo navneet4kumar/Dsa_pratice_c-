@@ -1,0 +1,3 @@
+ // void showdata();
+    // void showarea();
+  

@@ -1,0 +1,34 @@
+#include<iostream>
+using namespace std;
+int main(){
+    int a,b,c;
+    cout<<"enter 1st no";
+    cin>>a;
+    cout<<" enter 2nd no :";
+    cin>>b;
+    cout<<" enter 3rd no :";
+    cin>>c;
+    if(a>b){
+        if(a>c){
+            cout<<a<<" is a greater no";
+        }
+        else{
+            cout<<c<<" is a greater no";
+        }
+
+    }
+    if(b>a){
+        if(b>c){
+            cout<<b<<" is a largest no :";
+        }
+        else{
+            
+            cout<<c<<" is a largest no";
+        }
+    
+    }
+    else {
+      //  cout<<c;
+
+    }
+}
